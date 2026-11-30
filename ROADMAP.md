@@ -36,10 +36,12 @@ Better where the road gets hard.
 - Better guidance in tunnels and where GPS is weak
 - Pothole warnings: the phone feels the bumps on the road, drivers share them, and the HUD warns you before you reach one
 - Routes that avoid rough roads for low cars
+- Economical routes: fewer traffic lights and climbs, the ring road instead of the city centre
 
 ### 🔵 Next
 Your drives, told as a story.
 - **Drive HUD Wrapped**: a yearly summary of your trips, your roads and your cars
+- A list of car models in the garage: pick make, model and year instead of typing every detail
 - More from the garage: each car's history at a glance
 - Achievements for your kilometres, trips and countries, that unlock HUD styles and colours
 - Community points (for reported bugs and ideas) to exchange for car icons and other extras
