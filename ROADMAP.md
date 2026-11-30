@@ -45,6 +45,8 @@ Your drives, told as a story.
 - Community points (for reported bugs and ideas) to exchange for car icons and other extras
 - Spoken directions, in your language
 - Your own HUD: choose what shows and where
+- Report a problem or send an idea from inside the app, no GitHub account needed
+- Trip recordings sent to the developer by themselves after each trip, if you turn it on
 
 ### 🟣 Later
 A new map engine.
