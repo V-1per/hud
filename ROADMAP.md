@@ -15,10 +15,10 @@ Drive anywhere, maps that come to you, better speed limits and your data safe.
 - Your data safe: an encrypted copy online and an automatic copy on the phone
 - Fuel, consumption, CO2 and electric range for each car in the garage; no lag when typing an address
 
-### 🟢 Now in beta · 2.5.0.1 Tandem
+### 🟢 Now in beta · 2.5.0.2 Tandem
 The HUD on another screen, linked to your phone.
 - **The PC app as the HUD** (BETA Feature): drive it from your phone on the same Wi-Fi, and use the phone while the HUD drives, with *End* in a small window and your calls on the HUD
-- **ESP32 display** (BETA Feature): a first prototype of a Drive HUD screen of its own, a small ESP32 board that shows the HUD of the trips your phone navigates, over Bluetooth
+- **ESP32 display** (BETA Feature): a first prototype of a Drive HUD screen of its own, a small ESP32 board that shows the HUD of the trips your phone navigates, over Bluetooth; it reconnects as soon as the board is back
 
 ### 🔵 Coming soon
 Better where the road gets hard, and more screens for the HUD.
