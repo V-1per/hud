@@ -4,38 +4,25 @@ Where Drive HUD is heading, in order. There are no fixed dates and plans may cha
 
 ---
 
-### ✅ Just released · 2.2.8.7 Green Light
-A smoother start on any phone.
-- A guided setup that gets every feature working in a few steps
-- Updates that install from inside the app
-- Lighter maps for phones with less memory
-- Sounds at speed cameras, with the music lowered for a moment
-- The HUD where you see it best, and calendar reminders on it
-- WhatsApp calls answered from the car
-- Encrypted trip recordings, and the app's permanent signing key
-
-### 🟢 Now in beta · 2.4.8 Open Road
+### ✅ Just released · 2.4.9.1 Open Road
 Drive anywhere, maps that come to you, better speed limits and your data safe.
-- **Better limits on slip roads and inside towns:** a slip road takes its own sign, links with no sign show at most 50, and town roads with no sign no longer show 90
-- **Calls you can hear** even with the media volume down, and **steadier limits** beside slip roads, in queues and after you skip a turn, with fewer U-turn requests
-- **No lag when typing an address**, even with big maps; bigger numbers in the red LED style; clearer language and music settings
-- **Steadier speed limits on expressways:** no more 80 / 100 / 80 between signs, and no wrong limit from an exit you don't take while following a route
-- **Speed cameras on one side of the road** warn only the drivers going that way, not the other carriageway
-- Calls answered with a Bluetooth button while music is playing
-- **Drive without a destination:** tap *Start drive* and the HUD shows your speed, the limit, cameras and bumps ahead and the map around you. Your trip is saved to your timeline when you end it
-- Wrong speed limits: after a trip, the app shows the places where the limit seemed wrong, and you can send them so the maps get fixed
-- An encrypted copy of your data online, restored on a new phone with a recovery code
-- Fewer wrong limits on city avenues
-- New countries: France, Belgium, Luxembourg, Switzerland, Austria and Poland
-- Find towns in countries whose map you don't have, and get the maps a long trip crosses
-- The app offers the maps of the country you are in
-- Speed bump warnings
-- Fewer false speeding alarms near towns
-- An automatic copy of your data on the phone, to restore after reinstalling
-- Send a trip recording to the developer with one tap, no account needed
+- **Answer calls with the car's button:** the phone rings through the car's hands-free during a trip
+- **Better speed limits:** slip roads take their own sign, steadier limits in towns and on expressways (no more 50 / 90 / 50 or 80 / 100 / 80), no wrong limit from an exit you don't take
+- **Speed cameras on one side of the road** warn only the drivers going that way
+- **Drive without a destination:** tap *Start drive* and the HUD follows the road you are on; the trip goes to your timeline
+- New countries: France, Belgium, Luxembourg, Switzerland, Austria and Poland, and the maps a long trip crosses
+- Speed bump warnings, fewer false speeding alarms, and wrong limits you can report after a trip
+- Your data safe: an encrypted copy online and an automatic copy on the phone
+- Fuel, consumption, CO2 and electric range for each car in the garage; no lag when typing an address
+
+### 🟢 Now in beta · 2.5.0.1 Tandem
+The HUD on another screen, linked to your phone.
+- **The PC app as the HUD** (BETA Feature): drive it from your phone on the same Wi-Fi, and use the phone while the HUD drives, with *End* in a small window and your calls on the HUD
+- **ESP32 display** (BETA Feature): a first prototype of a Drive HUD screen of its own, a small ESP32 board that shows the HUD of the trips your phone navigates, over Bluetooth
 
 ### 🔵 Coming soon
-Better where the road gets hard.
+Better where the road gets hard, and more screens for the HUD.
+- An old phone as the HUD, linked to the phone that navigates
 - Better guidance in tunnels and where GPS is weak
 - Pothole warnings: the phone feels the bumps on the road, drivers share them, and the HUD warns you before you reach one
 - Routes that avoid rough roads for low cars
