@@ -15,11 +15,11 @@ Drive anywhere, maps that come to you, better speed limits and your data safe.
 - Your data safe: an encrypted copy online and an automatic copy on the phone
 - Fuel, consumption, CO2 and electric range for each car in the garage; no lag when typing an address
 
-### 🟢 Now in beta · 3.0.0 Atlas
+### 🟢 Now in beta · 3.0.1 Atlas
 A new map engine, starting with Portugal, and the HUD on another screen.
 - **New map engine (Portugal first):** only the detailed streets around you, at your destination and along the road ahead stay in memory, and they follow you as you drive; a far destination lands on its own street
 - **The PC app as the HUD** (BETA Feature): drive it from your phone on the same Wi-Fi, and use the phone while the HUD drives, with *End* in a small window and your calls on the HUD
-- **ESP32 display** (BETA Feature): a first prototype of a Drive HUD screen of its own, a small ESP32 board that shows the HUD of the trips your phone navigates, over Bluetooth; it reconnects as soon as the board is back
+- **ESP32 display** (BETA Feature): a first prototype of a Drive HUD screen of its own, a small ESP32 board that shows the HUD of the trips your phone navigates, over Bluetooth; it reconnects as soon as the board is back, and the trip keeps going with the phone's screen off
 
 ### 🔵 Coming soon
 Better where the road gets hard, and more screens for the HUD.
