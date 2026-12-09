@@ -18,7 +18,7 @@ This repository only holds the **files and versions** of the app. The source cod
 - **Calls, messages and music:** shown on the HUD; calls are answered with the car's or headset's button, so you never touch the phone.
 - **Try it first:** [open it in your browser](https://v-1per.github.io/hud/) with the maps of Portugal and a simulated drive, no install.
 - **Stable or BETA:** the *latest release* has been tested on real drives; a *BETA* has the newest changes and may still have bugs (see [Versions](#versions)).
-- **Privacy:** no account, no ads, no analytics. See [Privacy](PRIVACY.md).
+- **Privacy:** no account, no ads, no tracking. The app is only counted, anonymously, in the number of drivers (no name, no id, no location; you can turn it off). See [Privacy](PRIVACY.md).
 
 ## Downloads
 
@@ -70,7 +70,7 @@ Other brands have similar options, usually under Settings → Security (for exam
 
 ## Privacy
 
-No account, no ads, no analytics: what you do in the app stays on your phone. What goes online and why, and each Android permission: [Privacy](PRIVACY.md).
+No account, no ads, no tracking: what you do in the app stays on your phone. Once a day the app is counted, anonymously, in the number of drivers ([totals on the Community page](COMMUNITY.md)); *Settings › Your data* turns it off. What goes online and why, and each Android permission: [Privacy](PRIVACY.md).
 
 ## Problems and suggestions
 

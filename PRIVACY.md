@@ -1,6 +1,6 @@
 # Drive HUD · Privacy
 
-**Short version:** Drive HUD has no account, no ads and no analytics. What you do in the app stays on your phone. The app only goes online to download maps and updates, and nothing about you is sent unless you choose to send it.
+**Short version:** Drive HUD has no account, no ads and no tracking. What you do in the app stays on your phone. The app goes online to download maps and updates, and once a day to be counted, anonymously, in the number of people using it (you can turn that off). Nothing about you is sent unless you choose to send it.
 
 ## What stays on your phone
 
@@ -19,8 +19,15 @@ You can copy all of it with *Settings › Your data › Export* and move it to a
 | Looking for a new version (at most once a day, or *Check for updates*) and downloading it | GitHub | nothing about you: it reads the list of versions |
 | *Satellite* or *Relief* map type, only if you choose it | Esri (ArcGIS Online) | which map tiles are shown, so roughly the area you are looking at |
 | Opening a short Google Maps link shared with the app | Google | that link, to find the place it points to |
+| Being counted in the number of users (once a day; *Settings › Your data* turns it off) | the developer's small server (a Cloudflare Worker) | the app version, Android or PC, the country of your first map, and two marks: first time this month, new install. See below |
 
 Navigation, routes, search and the HUD work offline, on the phone.
+
+## Counting users (on by default, anonymous)
+
+To know how many people use Drive HUD, once a day the app tells the developer's server it was used. It sends only: the app version, Android or PC, the country of the first map you have switched on (for example `IT`, nothing finer), whether this is the first time this month, and whether this is a new install.
+
+There is **no name, no id and no location**, so one phone cannot be followed from day to day. The server only adds 1 to counters for that day (and month); it keeps no IP address, no time of day and no log of the requests. The totals are public on the [Community page](COMMUNITY.md), and numbers under 5 in a country or version are shown as "<5". *Settings › Your data › Count me in the user numbers* turns it off, and then nothing is sent.
 
 ## Trip recordings (optional)
 
